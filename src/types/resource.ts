@@ -669,6 +669,18 @@ export const resourceData: Resource = {
           type: "article",
           url: "https://benmoseley.blog/",
         },
+        {
+          id: "cameron-wolfe-blog",
+          name: "Cameron R. Wolfe",
+          type: "article",
+          url: "https://cameronrwolfe.substack.com",
+        },
+        {
+          id: "calvin-luo-blog",
+          name: "Calvin Luo",
+          type: "article",
+          url: "https://calvinyluo.com",
+        },
       ],
     },
     {
@@ -1256,6 +1268,19 @@ export const resourceData: Resource = {
           ],
         },
         {
+          id: "diffusion-models",
+          name: "Diffusion Models",
+          type: "folder",
+          children: [
+            {
+              id: "understanding-diffusion-models",
+              name: "Understanding Diffusion Models: A Unified Perspective",
+              type: "article",
+              url: "https://calvinyluo.com/2022/08/26/diffusion-tutorial.html",
+            },
+          ],
+        },
+        {
           id: "roadmap",
           name: "Roadmap",
           type: "article",
@@ -1538,6 +1563,12 @@ export const resourceData: Resource = {
           name: "Hugging Face - Deep RL Course",
           type: "article",
           url: "https://huggingface.co/learn/deep-rl-course/unit0/introduction",
+        },
+        {
+          id: "grpo-tricks",
+          name: "GRPO++: Tricks for Making RL Actually Work",
+          type: "article",
+          url: "https://cameronrwolfe.substack.com/p/grpo-tricks",
         },
       ],
     },
